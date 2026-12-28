@@ -4,29 +4,13 @@ Thank you for your interest in contributing to **NaranjoSolutions**! Whether you
 
 ---
 
-## 🧱 How to Contribute
+## How to contribute
 
-### 1. Fork the Repository
+Use `main` as the normal integration branch and create short-lived working branches from its current revision. Use a fork for external contributions or a named branch directly when you have write access. Keep each PR focused on one logical change, use a Conventional Commit title, and require passing checks and the repository's review requirements before squash merging. Start new work from fresh `main` after merge; repository-configured automatic head-branch cleanup is allowed, but do not delete branches that contain additional work. Do not push directly to `main` or bypass protections. Release and hotfix procedures remain repository-specific.
 
-Create your own copy of the repository to work on.
+Do not assume a merge deploys to production. Follow the project's release, compatibility and approval procedures. Existing repositories with other branch models require reviewed migration; do not rename or delete their long-lived branches as part of normal work.
 
-### 2. Create a New Branch
-
-Use a descriptive name:
-
-```bash
-git checkout -b feature/user-authentication
-```
-
-## 🤝 Contributing
-
-Contributions are welcome! Please follow these steps:
-
-1. Fork the repository
-2. Create a feature branch: `git checkout -b feat/YourFeatureName`
-3. Commit your changes: `git commit -am 'Add your feature'`
-4. Push to the branch: `git push origin feat/YourFeatureName`
-5. Open a pull request
+See the [engineering handbook Git standard](https://github.com/alonsovndev/engineering-handbook/blob/main/docs/git/README.md).
 
 ## 📞 Need Help?
 
